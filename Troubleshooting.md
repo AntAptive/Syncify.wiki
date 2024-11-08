@@ -20,7 +20,7 @@ If Syncify's window title starts with "**Select**" (as shown in the image below)
 Remember to rebuild Syncify by opening `build.bat` or running `npm run build`.<br>
 If your versbosity is set to 3 or higher, Syncify will output what theme is in `config.env` at server start. If the themes are mismatched, build Syncify again.
 
-## Syncify stopped working after I set everything up!
+## Syncify stopped working after I set everything up
 Syncify's server must be running in order for song info to be displayed. Syncify cannot currently run in the background.
 
 Open `start.bat` to restart Syncify.
