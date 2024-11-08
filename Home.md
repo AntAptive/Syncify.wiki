@@ -3,4 +3,5 @@
 Syncify is an open-source "Now Playing" widget that displays what you're currently playing on Spotify®.
 
 *Syncify is an independent project that uses the Spotify API but is not affiliated with, sponsored, or endorsed by Spotify. Spotify is a registered trademark of Spotify AB.*
-### Please see the sidebar for all wiki pages.
+
+**Please see the sidebar for all wiki pages.**
