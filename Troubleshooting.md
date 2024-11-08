@@ -1,6 +1,6 @@
 ## General Troubleshooting
 If you're encountering issues, ensure your `config.env` file is configured properly and open `build.bat` or run `npm run build`.<br/>
-If issues are persistent and you're unsure how to resolve them, contact me on Discord or open an issue.
+If issues are persistent and you're unsure how to resolve them, contact AntAptive on Discord or open an issue.
 
 ## Syncify is frozen
 Check if Syncify's Command Prompt window is in **QuickEdit mode**.<br>
