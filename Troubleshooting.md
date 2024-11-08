@@ -20,3 +20,9 @@ If Syncify's window title starts with "**Select**" (as shown in the image below)
 Remember to rebuild Syncify by opening `build.bat` or running `npm run build`.<br>
 If your versbosity is set to 3 or higher, Syncify will output what theme is in `config.env` at server start. If the themes are mismatched, build Syncify again.
 
+## Syncify stopped working after I set everything up!
+Syncify's server must be running in order for song info to be displayed. Syncify cannot currently run in the background.
+
+Open `start.bat` to restart Syncify.
+
+Don't worry about Syncify slowing down your PC. It uses on average ~40-50 MB of RAM. If it's consistently using more or causing performance issues, please [open an issue](https://github.com/AntAptive/Syncify/issues/new) so we can look into it.
