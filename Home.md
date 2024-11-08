@@ -1,0 +1,3 @@
+![Syncify Banner](https://github.com/AntAptive/Syncify/blob/main/readme/SyncifyBanner.png)
+# Welcome to the Syncify wiki!
+More coming soon...
