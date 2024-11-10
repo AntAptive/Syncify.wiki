@@ -9,7 +9,7 @@ If Syncify's window title starts with "**Select**" (as shown in the image below)
 ![SyncifyInSelectMode](https://github.com/user-attachments/assets/b61f8e4a-29c3-49ed-bfd7-a0ee0091b63d)<br><br>
 
 ### To disable QuickEdit Mode
-**NOTE:** QuickEdit mode is a part of Command Prompt, not Syncify. Disabling it is global and will affect all Command Prompt windows.<br>
+**NOTE:** QuickEdit mode is a part of Command Prompt, not Syncify. Though disabling it will only affect the window you disabled it in.<br>
 You will also lose the ability to drag-select text.
 1. **Right-click the window's title bar** and select **Properties**.
 2. Under the **Options** tab, untick **QuickEdit mode**. (See image below)<br><br>
