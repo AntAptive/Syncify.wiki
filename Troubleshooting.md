@@ -4,13 +4,13 @@ If issues are persistent and you're unsure how to resolve them, contact AntAptiv
 
 ## Syncify is frozen
 Check if Syncify's Command Prompt window is in **QuickEdit mode**.<br>
-If Syncify's window title starts with "**Select**" (as shown in the image below), **press ESC to exit QuickEdit mode**.<br><br>
+If Syncify's window title starts with "**Select**" (as shown in the image below), **press ESC with the window selected to exit QuickEdit mode**.<br><br>
 
 ![SyncifyInSelectMode](https://github.com/user-attachments/assets/b61f8e4a-29c3-49ed-bfd7-a0ee0091b63d)<br><br>
 
+### To disable QuickEdit Mode
 **NOTE:** QuickEdit mode is a part of Command Prompt, not Syncify. Disabling it is global and will affect all Command Prompt windows.<br>
-
-### To disable "Select" Mode
+You will also lose the ability to drag-select text.
 1. **Right-click the window's title bar** and select **Properties**.
 2. Under the **Options** tab, untick **QuickEdit mode**. (See image below)<br><br>
 
@@ -18,7 +18,7 @@ If Syncify's window title starts with "**Select**" (as shown in the image below)
 
 ## Syncify isn't loading the right theme
 Remember to rebuild Syncify by opening `build.bat` or running `npm run build`.<br>
-If your versbosity is set to 3 or higher, Syncify will output what theme is in `config.env` at server start. If the themes are mismatched, build Syncify again.
+**TIP:** If your versbosity is set to 3 or higher, Syncify will output what theme is in `config.env` at server start. If the themes are mismatched, build Syncify again.
 
 ## Syncify stopped working after I set everything up
 Syncify's server must be running in order for song info to be displayed. Syncify cannot currently run in the background.
