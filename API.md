@@ -62,3 +62,23 @@ More properties can be added anywhere within the request for any purpose, but th
   "firstArtist": "AntAptive",
   "coverArtUrl": "https://i1.sndcdn.com/artworks-B15kzRHc24eEG5kd-H6V3bA-t500x500.jpg"
 }
+```
+
+# /api/setplaystatus
+Sets the current song's play status manually, taking priority of the current song's play status until the Spotify API returns a new play status.
+
+POST requests to this endpoint must be in this format:
+```js
+{
+  playing: boolean,
+  stopped: boolean
+}
+```
+The properties listed above are expected at the minimum. Any additional properties will be disregarded. Please use the [/api/setsong](https://github.com/AntAptive/Syncify/wiki/API#apisetsong) endpoint to pass custom properties.
+### Example with valid format
+```js
+{
+  "playing": true,
+  "stopped": false,
+}
+```
