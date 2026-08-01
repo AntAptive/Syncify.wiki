@@ -1,17 +1,3 @@
-# /api/config
-Returns the user's configuration.
-
-### Example response
-```js
-{
-  "CLIENT_ID": "client_id",
-  "CLIENT_SECRET": "client_secret",
-  "PORT": "8888",
-  "THEME": "Default",
-  "VERBOSITY": "2"
-}
-```
-
 # /api/getsong
 Returns the current song.
 
