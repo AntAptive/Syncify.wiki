@@ -71,4 +71,4 @@ export default Theme;
 ## Contributing Public Themes
 If you wish to contribute a public theme to be included with Syncify, your theme must be appropriate and comply with [Spotify's Design & Branding Guidelines](https://developer.spotify.com/documentation/design).
 
-**[Create an issue](https://github.com/AntAptive/Syncify/issues/new) with an attached .JSX file to submit themes.**
+**Please [fork the repo](https://github.com/AntAptive/Syncify/fork), place your themes in [src/themes](https://github.com/AntAptive/Syncify/tree/main/src/themes), and create a pull request to submit themes.**
